@@ -1,8 +1,11 @@
 PlayFair - Stream Music Recognition
+
 🎵 Description
+
 A Python-based system that identifies songs playing from online radio streams in real-time using audio fingerprinting. Captures ~10-second audio samples and matches them against music databases.
 
 🛠 Technologies Used
+
 Python 3.8+ with PySide6 for GUI
 
 FFmpeg for audio stream capture
@@ -14,6 +17,7 @@ Librosa & SoundFile for audio processing
 Telegram Bot API for notifications
 
 📦 Third-Party Software & APIs
+
 FFmpeg (required) - Audio/video processing
 
 Audd.io (required) - Music recognition API (free tier available)
@@ -21,6 +25,7 @@ Audd.io (required) - Music recognition API (free tier available)
 Telegram Bot API (optional) - Push notifications
 
 📁 Scripts Overview
+
 main.py - Core Recognition Engine
 Activation: python main.py --stream "STREAM_URL"
 
@@ -53,6 +58,7 @@ Configurable message templates
 Error handling and timeouts
 
 ⚡ Quick Start
+
 pip install numpy librosa soundfile requests PySide6
 
 Install FFmpeg and add to PATH
